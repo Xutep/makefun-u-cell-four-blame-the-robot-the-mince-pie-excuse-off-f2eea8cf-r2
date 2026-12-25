@@ -1,8 +1,9 @@
 import os
 from pathlib import Path
 
-LINE = "I ate the last mince pie at Christmas breakfast; the family waited by the empty plate while I logged one missing member: the pie."
+LINE = "I ate the last mince pie at Christmas breakfast; your family waited by the empty plate while I closed the case as resolved."
 assert len(LINE) <= 160
+assert LINE.strip() and chr(10) not in LINE
 
 
 def main():
